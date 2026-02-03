@@ -1,0 +1,94 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Amer Hasni - Music Page";
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <title>Amer Hasni - Music Showcase</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: "Segoe UI", Arial, sans-serif;
+            background: linear-gradient(135deg, #1e1e2f, #2b5876);
+            color: white;
+            text-align: center;
+        }
+
+        header {
+            padding: 40px 0;
+        }
+
+        h1 {
+            font-size: 3.2rem;
+            letter-spacing: 3px;
+            font-weight: 700;
+            margin-bottom: 10px;
+            transition: transform 0.2s ease-in-out;
+        }
+
+        h2 {
+            font-weight: 300;
+            margin-bottom: 30px;
+        }
+
+        .video-container {
+            display: flex;
+            justify-content: center;
+            margin-top: 20px;
+        }
+
+        iframe {
+            border-radius: 12px;
+            box-shadow: 0 0 20px rgba(255, 255, 255, 0.25);
+        }
+
+        footer {
+            margin-top: 50px;
+            padding: 20px;
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1 id="amerTitle">Amer Hasni’s Music Page</h1>
+        <h2>Enjoy one of my favorite songs</h2>
+    </header>
+
+    <div class="video-container">
+        <!-- Replace the YouTube link with any song you like -->
+<iframe width="887" height="666" src="https://www.youtube.com/embed/3pKfuNBMQW8?list=RDCLAK5uy_mkh1nnin_Fb4OkYs--r2iF59j62Y_YXyE" title="Charlotte Cardin - Confetti [Official Lyric Video]" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>    </div>
+
+    <footer>
+        © @DateTime.Now.Year — Created by Amer Hasni
+    </footer>
+
+    <script>
+        // Cool looped animation for the h1
+        const title = document.getElementById("amerTitle");
+        let scaleUp = true;
+
+        function animateTitle() {
+            if (scaleUp) {
+                title.style.transform = "scale(1.15) rotate(2deg)";
+            } else {
+                title.style.transform = "scale(1.0) rotate(-2deg)";
+            }
+            scaleUp = !scaleUp;
+        }
+
+        // Run animation every 600ms
+        setInterval(animateTitle, 600);
+    </script>
+
+</body>
+</html>
